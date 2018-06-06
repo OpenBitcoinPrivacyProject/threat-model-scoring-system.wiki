@@ -32,4 +32,4 @@ TODO
 
 ## severity-benchmarks
 
-TODO
+This branch should build off of the `reorg-to-scoring-system` branch to introduce the notion of severity benchmarks.
