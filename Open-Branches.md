@@ -8,7 +8,7 @@ Not sure what this is for vs the `severity-benchmarks` branch -- consider for de
 
 ## clarify-documentation
 
-TODO
+Short contribute to README
 
 ## issue-73-network-observer-timezone-attack
 
