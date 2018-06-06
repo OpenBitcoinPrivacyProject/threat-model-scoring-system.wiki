@@ -12,19 +12,19 @@ Short contribute to README
 
 ## issue-73-network-observer-timezone-attack
 
-TODO
+updates to HJSON threat model file
 
 ## issue-79-coinjoin-vs-coinjoin-attacker
 
-TODO
+updates to HJSON threat model file
 
 ## issue-80
 
-TODO
+updates to HJSON threat model file
 
 ## issue-103
 
-TODO
+updates to HJSON threat model file
 
 ## reorg-to-scoring-system
 
