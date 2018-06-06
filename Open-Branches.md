@@ -4,7 +4,7 @@
 
 ## add-severity-benchmarks
 
-TODO
+Not sure what this is for vs the `severity-benchmarks` branch -- consider for deletion?
 
 ## clarify-documentation
 
